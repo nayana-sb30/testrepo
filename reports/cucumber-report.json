@@ -1,0 +1,204 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "ecommerce-validation;placing-the-order",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "placing the order",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "Login to the application with valid \"practice@abcd.com\" and \"Welcome@123\"",
+            "match": {
+              "location": "file:\\D:\\PlaywrightAutomationCucumberReports\\features\\step_definitions\\steps.js:13"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 1589699,
+              "error_message": "TypeError: Cannot read properties of undefined (reading 'locator')\n    at World.<anonymous> (file:///D:/PlaywrightAutomationCucumberReports/features/step_definitions/steps.js:19:32)\n    at Object.run (D:\\PlaywrightAutomationCucumberReports\\node_modules\\@cucumber\\cucumber\\lib\\user_code_runner.js:24:27)\n    at Object.run (D:\\PlaywrightAutomationCucumberReports\\node_modules\\@cucumber\\cucumber\\lib\\runtime\\step_runner.js:51:59)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async TestCaseRunner.invokeStep (D:\\PlaywrightAutomationCucumberReports\\node_modules\\@cucumber\\cucumber\\lib\\runtime\\test_case_runner.js:95:16)\n    at async TestCaseRunner.runStep (D:\\PlaywrightAutomationCucumberReports\\node_modules\\@cucumber\\cucumber\\lib\\runtime\\test_case_runner.js:244:26)\n    at async D:\\PlaywrightAutomationCucumberReports\\node_modules\\@cucumber\\cucumber\\lib\\runtime\\test_case_runner.js:175:44\n    at async TestCaseRunner.aroundTestStep (D:\\PlaywrightAutomationCucumberReports\\node_modules\\@cucumber\\cucumber\\lib\\runtime\\test_case_runner.js:120:32)\n    at async TestCaseRunner.runAttempt (D:\\PlaywrightAutomationCucumberReports\\node_modules\\@cucumber\\cucumber\\lib\\runtime\\test_case_runner.js:158:13)\n    at async TestCaseRunner.run (D:\\PlaywrightAutomationCucumberReports\\node_modules\\@cucumber\\cucumber\\lib\\runtime\\test_case_runner.js:136:35)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "Add \"ZARA COAT 3\" to the cart",
+            "match": {
+              "location": "file:\\D:\\PlaywrightAutomationCucumberReports\\features\\step_definitions\\steps.js:26"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "Verify \"ZARA COAT 3\" is displayed in the cart",
+            "match": {
+              "location": "file:\\D:\\PlaywrightAutomationCucumberReports\\features\\step_definitions\\steps.js:33"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "Enter valid details and place order",
+            "match": {
+              "location": "file:\\D:\\PlaywrightAutomationCucumberReports\\features\\step_definitions\\steps.js:42"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "verify order is present in the order history",
+            "match": {
+              "location": "file:\\D:\\PlaywrightAutomationCucumberReports\\features\\step_definitions\\steps.js:50"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Regression",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "ecommerce-validation",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Ecommerce validation",
+    "tags": [],
+    "uri": "features\\Ecommerce.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "error-message-validation;say-hello",
+        "keyword": "Scenario Outline",
+        "line": 3,
+        "name": "Say hello",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "a login to Ecommerce2 application with \"practice@abcd.com\" and \"Welcome@123se\"",
+            "result": {
+              "status": "ambiguous",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 5,
+            "name": "Verify Error message is displayed",
+            "result": {
+              "status": "ambiguous",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "error-message-validation",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Error Message Validation",
+    "tags": [],
+    "uri": "features\\ErrorValidations.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login;login-to-the-application",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "Login to the application",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I access the website",
+            "match": {
+              "location": "file:\\D:\\PlaywrightAutomationCucumberReports\\features\\step_definitions\\login_stepdef.js:18"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 198399,
+              "error_message": "TypeError: Cannot read properties of undefined (reading 'getLoginPage')\n    at World.<anonymous> (file:///D:/PlaywrightAutomationCucumberReports/features/step_definitions/login_stepdef.js:24:44)\n    at Object.run (D:\\PlaywrightAutomationCucumberReports\\node_modules\\@cucumber\\cucumber\\lib\\user_code_runner.js:24:27)\n    at Object.run (D:\\PlaywrightAutomationCucumberReports\\node_modules\\@cucumber\\cucumber\\lib\\runtime\\step_runner.js:51:59)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async TestCaseRunner.invokeStep (D:\\PlaywrightAutomationCucumberReports\\node_modules\\@cucumber\\cucumber\\lib\\runtime\\test_case_runner.js:95:16)\n    at async TestCaseRunner.runStep (D:\\PlaywrightAutomationCucumberReports\\node_modules\\@cucumber\\cucumber\\lib\\runtime\\test_case_runner.js:244:26)\n    at async D:\\PlaywrightAutomationCucumberReports\\node_modules\\@cucumber\\cucumber\\lib\\runtime\\test_case_runner.js:175:44\n    at async TestCaseRunner.aroundTestStep (D:\\PlaywrightAutomationCucumberReports\\node_modules\\@cucumber\\cucumber\\lib\\runtime\\test_case_runner.js:120:32)\n    at async TestCaseRunner.runAttempt (D:\\PlaywrightAutomationCucumberReports\\node_modules\\@cucumber\\cucumber\\lib\\runtime\\test_case_runner.js:158:13)\n    at async TestCaseRunner.run (D:\\PlaywrightAutomationCucumberReports\\node_modules\\@cucumber\\cucumber\\lib\\runtime\\test_case_runner.js:136:35)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "I enter the valid credentials \"practice@abcd.com\" and \"Welcome@123\"",
+            "match": {
+              "location": "file:\\D:\\PlaywrightAutomationCucumberReports\\features\\step_definitions\\login_stepdef.js:30"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "I logged into the app",
+            "match": {
+              "location": "file:\\D:\\PlaywrightAutomationCucumberReports\\features\\step_definitions\\login_stepdef.js:37"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "login",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login",
+    "tags": [],
+    "uri": "features\\Login.feature"
+  }
+]

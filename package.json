@@ -1,0 +1,29 @@
+{
+  "name": "playwrightautomation",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cucumber-js --import features/step_definitions/*.js --format json:reports/cucumber-report.json && node generate-report.js",
+    "allure:generate": "node utils/generate-allure-report.js",
+    "allure:open": "allure open allure-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@cucumber/cucumber": "^9.6.0",
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^24.0.10",
+    "allure-commandline": "^2.34.1",
+    "allure-cucumberjs": "^2.0.0",
+    "allure-js-commons": "^2.15.1",
+    "allure-playwright": "^3.3.3",
+    "multiple-cucumber-html-reporter": "^3.9.3"
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.2",
+    "dotenv": "^17.4.2"
+  }
+}
